@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Central Leaf & Gain Symbol -->
+    <path
+        android:pathData="M54,22 C54,22 51,36 38,43 C46,45 52,51 54,64 C56,51 62,45 70,43 C57,36 54,22 54,22 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54"
+                android:startY="22"
+                android:endX="54"
+                android:endY="64"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#4ADE80" />
+                <item android:offset="1.0" android:color="#22C55E" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Side Leaf Left -->
+    <path
+        android:pathData="M38,43 C38,43 27,47 22,57 C29,59 34,66 38,76 C39,66 45,61 54,64 C47,56 42,48 38,43 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="22"
+                android:startY="43"
+                android:endX="54"
+                android:endY="76"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#86EFAC" />
+                <item android:offset="1.0" android:color="#16A34A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Side Leaf Right -->
+    <path
+        android:pathData="M70,43 C70,43 81,47 86,57 C79,59 74,66 70,76 C69,66 63,61 54,64 C61,56 66,48 70,43 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="86"
+                android:startY="43"
+                android:endX="54"
+                android:endY="76"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#86EFAC" />
+                <item android:offset="1.0" android:color="#16A34A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Base / Stem and Gain Flame / Bowl accent -->
+    <path
+        android:pathData="M52,62 L56,62 L55,84 L53,84 Z"
+        android:fillColor="#15803D" />
+
+    <!-- Gain Upward Growth Arrow / Nutrition Indicator in Golden Amber -->
+    <path
+        android:pathData="M54,48 L62,56 L57,56 L57,68 L51,68 L51,56 L46,56 Z"
+        android:fillColor="#FBBF24" />
+
+</vector>

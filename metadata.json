@@ -1,0 +1,6 @@
+{
+  "name": "MunchGain",
+  "description": "Appetite, nutrition, and weight gain optimization coach for heavy cannabis consumers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
